@@ -1,0 +1,70 @@
+:root {
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --text-xs: .8125rem;
+  --text-sm: .875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-display: clamp(3.4rem, 7.8vw, 7.6rem);
+  --text-display-s: clamp(2.6rem, 5vw, 4.6rem);
+  --text-section: clamp(2.1rem, 3.8vw, 3.6rem);
+  --text-title: 1.5rem;
+  --text-lead: 1.25rem;
+
+  --color-paper: oklch(10.5% .008 255);
+  --color-paper-2: oklch(15% .010 255);
+  --color-paper-3: oklch(21% .012 255);
+  --color-ink: oklch(96% .004 255);
+  --color-ink-2: oklch(84% .006 255);
+  --color-muted: oklch(70% .008 255);
+  --color-rule: oklch(32% .010 255);
+  --color-accent: oklch(80% .13 72);
+  --color-accent-ink: oklch(12% .012 255);
+  --color-focus: oklch(86% .14 72);
+  --color-error: oklch(78% .13 30);
+  --color-success: oklch(80% .10 150);
+  --color-scrim: oklch(10.5% .008 255 / .96);
+  --color-clear: oklch(10.5% .008 255 / 0);
+
+  --font-display: 'Russo One', sans-serif;
+  --font-body: 'PT Sans', sans-serif;
+
+  --container: 1440px;
+  --gutter: 48px;
+  --gap-columns: 32px;
+  --header-h: 78px;
+  --section-gap-s: 96px;
+  --section-gap: 136px;
+  --section-gap-l: 176px;
+
+  --radius-card: 2px;
+  --rule-hair: 1px;
+  --shadow-card: none;
+  --tracking-display: 0;
+
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-in: cubic-bezier(.7, 0, .84, 0);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+}
