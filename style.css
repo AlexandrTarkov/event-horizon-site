@@ -6,7 +6,6 @@
 /* Hallmark · dropped #moments-title, #scene-explore, #scene-crew, #tab-explore, #tab-crew · the manual scene switcher was replaced by the station gallery */
 @import url('./tokens.css');
 @import url('./base.css');
-@import url('./mobile.css?v=20261214-white');
 
 @font-face { font-family: 'Russo One'; src: url('assets/russo-one.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: 'PT Sans'; src: url('assets/pt-sans.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
